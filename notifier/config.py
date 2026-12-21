@@ -14,7 +14,4 @@ VENUES = {
     "ALUC": "ALLU Cinemas Kokapet",
 }
 
-# Shows in formats containing this (spaces ignored) are marked ⭐ and listed first in alerts
-PRIORITY_FORMAT = "MS INFVSN"
-
 STATE_FILE = "state.json"
